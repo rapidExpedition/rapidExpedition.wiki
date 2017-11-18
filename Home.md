@@ -1,1 +1,1 @@
-Welcome to the theExpeditionarium wiki!
+Welcome to the rapidExpedition wiki!
