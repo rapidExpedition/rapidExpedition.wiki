@@ -20,5 +20,5 @@ And so what precisely do we mean by ***expedition***? as this is not a term toda
 Thus do we coin the term, ***Rapid Expedition***.
 
 <p align="center">
- <img src="https://gateway.ipfs.io/ipfs/QmWsPyd5ED28EX4RbmjBHE6ycDqdizHU5imsnf3mpFSL1X/public/img/jamesCaird.jpg" style="padding:32px;">
+ <img src="../public/img/ManOnHighWire.jpg" alt="Man on the High Wire" style="padding:32px;">
 </p>
