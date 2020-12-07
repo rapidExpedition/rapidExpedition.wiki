@@ -2,5 +2,6 @@ From [Gutenberg](https://en.wikipedia.org/wiki/Johannes_Gutenberg#Printing_press
 
 No less should we distinguish the manner of a message's drafting from the instruments there in use, inscribed as they are into their respective manner of media, the instantiating means of transmission as inexorable from the medium of transmission.
 
-<sup>
-1. <small id="f1"> Suggesting here that no small amount of attention or even credence be paid to Marshall McLuhan's notion of [*medium as message*](https://en.wikipedia.org/wiki/The_medium_is_the_message). [↩](#a1)</small>
+
+***
+<sup id="f1"> 1. Suggesting here that no small amount of attention or even credence be paid to Marshall McLuhan's notion of [*medium as message*](https://en.wikipedia.org/wiki/The_medium_is_the_message). [↩](#a1)</sup>
