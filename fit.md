@@ -17,4 +17,5 @@ Here are listed some efforts toward articulating the *mode of rapid expedition* 
 
 <sup>
     1. <small id="f1"> The concept of *bun bu ichi* (ぶんぶ-), or *pen and sword in accord*, as extrapolated and popularized by [Yukio Mishima](https://g.co/kgs/osfEL5) asserts that the essentially corrosive function of words upon the world and the body in particular finds reconciliation in a martial orientation which demands a virtuosity of physical form and practice in congruity with literary form and practice--that one's words might prove worthy of one's actions and vice-versa. [↩](#a1)</small>
+
     2. <small id="f2"> From his posthumously published [*Theses on Feuerbach*](https://en.wikipedia.org/wiki/Theses_on_Feuerbach): *"Die Philosophen haben die Welt nur verschieden interpretiert; es kommt aber darauf an, sie zu verändern."* [↩](#a2)</small>
