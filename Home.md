@@ -4,6 +4,6 @@
 
 ---
 
-1. <small id="f1"> Paraphrasing certain elements of the [Manifesto del Futurismo](https://en.wikipedia.org/wiki/Manifesto_of_Futurism). [↩](#a1)</small>
+> 1. <small id="f1"> Paraphrasing certain elements of the [Manifesto del Futurismo](https://en.wikipedia.org/wiki/Manifesto_of_Futurism). [↩](#a1)</small>
 
 ---
