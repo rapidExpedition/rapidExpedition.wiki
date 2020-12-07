@@ -1,5 +1,5 @@
 <p align="center">
- <img src="https://ipfs.fleek.co/ipfs/QmYy25jKXr1ahVy6SELjMwiVCzBguJaByUVCXpmmtaVpRo/public/img/oldGym.jpg">
+ <img src="https://ipfs.fleek.co/ipfs/QmYgVCWxm8VqtdCnCF2NNY71PgX4XXA4mQGxWjucEbwE7o">
 </p>
 
 The archaic dichotomy of mind and body is one which manifests most tellingly in the deep divide between intellectual and physical pursuits plainly evident across cultures.  To some extent is this divide integral to the demands of particular labors and the dimensions of their utility to society.  Certainly when it comes to budgeting one's time toward becoming specialized in one pursuit or another might one understandably do so at the expense of all else--particularly in forgoing whatever might seem diametrically opposed to such specialization.
